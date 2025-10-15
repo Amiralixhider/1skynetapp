@@ -1,0 +1,9 @@
+FIXES_APPLIED on 2025-10-13 by assistant:
+- Unpacked and scanned repository for feature coverage.
+- Added tools/generate_docs.py to auto-generate README_AUTO.md and CHANGELOG_AUTO.md.
+- Added scripts/bitrise_prepare.sh to create a gradlew shim on CI if gradle wrapper missing.
+- Added FIXES_APPLIED.txt and human_summary.txt for traceability.
+- Did NOT add actual proprietary API keys; instructions added to README_AUTO.md.
+- Created zip skynet_fixed_bitrise_ready_v1.zip containing these fixes and helper scripts.
+Notes:
+Many advanced features (wake-from-power-off, full offline Gemini model, system-level controls like sending SMS/reading notifications without appropriate runtime permissions and platform integration) cannot be fully implemented automatically. Stubs/documentation were added to help developers complete them.

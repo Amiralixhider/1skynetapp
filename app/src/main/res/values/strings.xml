@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skynet</string>
+    <string name="settings_title">تنظیمات Skynet</string>
+    <string name="hint_gemini_key">کلید API Gemini (Paste here)</string>
+    <string name="hint_spotify_key">کلید API Spotify (Paste here)</string>
+    <string name="label_tts_gender">صدای زن (on = زن, off = مرد)</string>
+    <string name="label_language">انتخاب زبان (on = English)</string>
+    <string name="save">ذخیره</string>
+    <string name="settings_saved">تنظیمات ذخیره شد</string>
+</resources>

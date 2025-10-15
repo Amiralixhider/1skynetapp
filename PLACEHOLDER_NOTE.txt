@@ -1,0 +1,3 @@
+Spotify/Podcast placeholder created under app/src/main/assets/placeholders/podcast_placeholder.mp3
+At runtime, SpotifyHelper.fetchLatestPodcastPlaceholder() will look for a file under context.filesDir/placeholders/podcast_placeholder.mp3
+You can copy the asset to filesDir on first run or modify SpotifyHelper to load asset stream.

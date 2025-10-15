@@ -1,0 +1,35 @@
+
+format_version: '11'
+default_step_lib_source: https://github.com/bitrise-io/bitrise-steplib.git
+workflows:
+  primary:
+    steps:
+    - git-clone: {}
+    - cache-pull: {}
+    - script:
+        title: Install SDK (placeholder)
+        inputs:
+        - content: |
+            #!/bin/bash
+            echo "Ensure Android SDK and licenses are present on the build VM"
+    - gradle-runner:
+        inputs:
+        - gradle_file: "$BITRISE_SOURCE_DIR/app/build.gradle.kts"
+        - gradle_task: "assembleRelease"
+        - gradlew_path: "$BITRISE_SOURCE_DIR/gradlew"
+    - deploy-to-bitrise-io: {}
+
+envs:
+  - ANDROID_KEYSTORE_PATH: "$BITRISEIO_ANDROID_KEYSTORE_URL"
+  - ANDROID_KEYSTORE_PASSWORD: "$BITRISEIO_ANDROID_KEYSTORE_PASSWORD"
+  - ANDROID_KEY_ALIAS: "$BITRISEIO_ANDROID_KEYSTORE_ALIAS"
+  - ANDROID_KEY_PASSWORD: "$BITRISEIO_ANDROID_KEYSTORE_PRIVATE_KEY_PASSWORD"
+
+- script:
+    title: Download models (Vosk / openWakeWord)
+    inputs:
+    - content: |
+        #!/bin/bash
+        set -e
+        echo "Running download_models.sh"
+        bash ./scripts/download_models.sh

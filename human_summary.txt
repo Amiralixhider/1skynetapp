@@ -1,0 +1,36 @@
+Top-level entries in the zip:
+.gitignore
+FEATURES_ADDED_50.txt
+MODEL_SETUP_README.md
+PATCH_README.txt
+PLACEHOLDER_NOTE.txt
+README.md
+app
+bitrise.yml
+build.gradle.kts
+scripts
+settings.gradle.kts
+
+Detected keyword occurrences (sample):
+- '.lrc': found in 4 file(s) e.g. ['PATCH_README.txt', 'PATCH_README.txt', 'app/src/main/java/com/example/skynet/media/RadioScheduler.kt']
+- 'Bitrise': found in 5 file(s) e.g. ['README.md', 'build.gradle.kts', 'PATCH_README.txt']
+- 'EncryptedSharedPreferences': found in 2 file(s) e.g. ['PATCH_README.txt', 'app/src/main/java/com/example/skynet/util/EncryptedPrefs.kt']
+- 'Gemini': found in 6 file(s) e.g. ['README.md', 'PATCH_README.txt', 'app/build.gradle.kts']
+- 'LRC': found in 1 file(s) e.g. ['README.md']
+- 'alarm': found in 1 file(s) e.g. ['app/src/main/java/com/example/skynet/features/IntentParser.kt']
+- 'apiKey': found in 1 file(s) e.g. ['app/src/main/java/com/example/skynet/features/WeatherHelper.kt']
+- 'battery': found in 1 file(s) e.g. ['app/src/main/java/com/example/skynet/features/OnboardingActivity.kt']
+- 'bitrise': found in 2 file(s) e.g. ['README.md', 'bitrise.yml']
+- 'build.gradle': found in 3 file(s) e.g. ['README.md', 'bitrise.yml', 'app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt']
+- 'call': found in 10 file(s) e.g. ['README.md', 'PATCH_README.txt', 'MODEL_SETUP_README.md']
+- 'face': found in 3 file(s) e.g. ['app/src/main/java/com/example/skynet/data/JokeDao.kt', 'app/src/main/java/com/example/skynet/net/GeminiClient.kt', 'app/src/main/java/com/example/skynet/net/TelegramClient.kt']
+- 'gemini': found in 4 file(s) e.g. ['PATCH_README.txt', 'app/src/main/java/com/example/skynet/settings/SettingsActivity.kt', 'app/src/main/java/com/example/skynet/settings/SettingsFragment.kt']
+- 'gradle': found in 6 file(s) e.g. ['README.md', '.gitignore', 'bitrise.yml']
+- 'lrc': found in 3 file(s) e.g. ['PATCH_README.txt', 'app/src/main/java/com/example/skynet/media/LyricsParser.kt', 'app/src/main/java/com/example/skynet/media/RadioScheduler.kt']
+- 'manifest': found in 1 file(s) e.g. ['app/src/main/AndroidManifest.xml']
+- 'notification': found in 4 file(s) e.g. ['app/src/main/AndroidManifest.xml', 'app/src/main/java/com/example/skynet/features/OnboardingActivity.kt', 'app/src/main/java/com/example/skynet/services/ListeningService.kt']
+- 'playback': found in 1 file(s) e.g. ['app/build.gradle.kts']
+- 'player': found in 5 file(s) e.g. ['FEATURES_ADDED_50.txt', 'app/build.gradle.kts', 'app/src/main/java/com/example/skynet/features/MultiplayerGame.kt']
+- 'podcast': found in 5 file(s) e.g. ['README.md', 'PLACEHOLDER_NOTE.txt', 'app/src/main/java/com/example/skynet/media/RadioScheduler.kt']
+
+Assistant: Added helper scripts and FIXES_APPLIED.txt

@@ -1,0 +1,346 @@
+{
+  "found_files": [
+    "app/",
+    "scripts/",
+    "README.md",
+    ".gitignore",
+    "bitrise.yml",
+    "build.gradle.kts",
+    "settings.gradle.kts",
+    "PATCH_README.txt",
+    "FEATURES_ADDED_50.txt",
+    "PLACEHOLDER_NOTE.txt",
+    "MODEL_SETUP_README.md",
+    "app/src/",
+    "app/build.gradle.kts",
+    "app/src/main/",
+    "app/src/main/assets/",
+    "app/src/main/java/",
+    "app/src/main/kotlin/",
+    "app/src/main/res/",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/assets/placeholders/",
+    "app/src/main/assets/jokes.json",
+    "app/src/main/assets/models_config.json",
+    "app/src/main/assets/placeholders/podcast_placeholder.mp3",
+    "app/src/main/java/com/",
+    "app/src/main/java/com/example/",
+    "app/src/main/java/com/example/skynet/",
+    "app/src/main/java/com/example/skynet/audio/",
+    "app/src/main/java/com/example/skynet/commands/",
+    "app/src/main/java/com/example/skynet/data/",
+    "app/src/main/java/com/example/skynet/features/",
+    "app/src/main/java/com/example/skynet/games/",
+    "app/src/main/java/com/example/skynet/media/",
+    "app/src/main/java/com/example/skynet/net/",
+    "app/src/main/java/com/example/skynet/security/",
+    "app/src/main/java/com/example/skynet/services/",
+    "app/src/main/java/com/example/skynet/settings/",
+    "app/src/main/java/com/example/skynet/ui/",
+    "app/src/main/java/com/example/skynet/util/",
+    "app/src/main/java/com/example/skynet/wake/",
+    "app/src/main/java/com/example/skynet/MainActivity.kt",
+    "app/src/main/java/com/example/skynet/audio/TTSManager.kt",
+    "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt",
+    "app/src/main/java/com/example/skynet/data/Joke.kt",
+    "app/src/main/java/com/example/skynet/data/JokeDao.kt",
+    "app/src/main/java/com/example/skynet/data/AppDatabase.kt",
+    "app/src/main/java/com/example/skynet/data/JokesRepository.kt",
+    "app/src/main/java/com/example/skynet/features/VAD.kt",
+    "app/src/main/java/com/example/skynet/features/HotwordPersonalizer.kt",
+    "app/src/main/java/com/example/skynet/features/IntentParser.kt",
+    "app/src/main/java/com/example/skynet/features/CommandChainer.kt",
+    "app/src/main/java/com/example/skynet/features/FavoritesManager.kt",
+    "app/src/main/java/com/example/skynet/features/QuickReplies.kt",
+    "app/src/main/java/com/example/skynet/features/ScheduledActions.kt",
+    "app/src/main/java/com/example/skynet/features/SilentHours.kt",
+    "app/src/main/java/com/example/skynet/features/JokeUpdater.kt",
+    "app/src/main/java/com/example/skynet/features/BackupRestore.kt",
+    "app/src/main/java/com/example/skynet/features/OfflineDictionary.kt",
+    "app/src/main/java/com/example/skynet/features/VoiceLogs.kt",
+    "app/src/main/java/com/example/skynet/features/VoiceMacros.kt",
+    "app/src/main/java/com/example/skynet/features/LowPower.kt",
+    "app/src/main/java/com/example/skynet/features/CrossfadePlayer.kt",
+    "app/src/main/java/com/example/skynet/features/StationManager.kt",
+    "app/src/main/java/com/example/skynet/features/SmartShuffle.kt",
+    "app/src/main/java/com/example/skynet/features/PodcastDownloader.kt",
+    "app/src/main/java/com/example/skynet/features/LyricsHighlighter.kt",
+    "app/src/main/java/com/example/skynet/features/VisualizerActivity.kt",
+    "app/src/main/java/com/example/skynet/features/EqualizerManager.kt",
+    "app/src/main/java/com/example/skynet/features/ShareTrack.kt",
+    "app/src/main/java/com/example/skynet/features/ThemeEngine.kt",
+    "app/src/main/java/com/example/skynet/features/OnboardingActivity.kt",
+    "app/src/main/java/com/example/skynet/features/VoicePersonaEditor.kt",
+    "app/src/main/java/com/example/skynet/features/WakewordRecorder.kt",
+    "app/src/main/java/com/example/skynet/features/MultiUserManager.kt",
+    "app/src/main/java/com/example/skynet/features/AccessibilityHelper.kt",
+    "app/src/main/java/com/example/skynet/features/CalendarIntegration.kt",
+    "app/src/main/java/com/example/skynet/features/RemindersManager.kt",
+    "app/src/main/java/com/example/skynet/features/HomeBridge.kt",
+    "app/src/main/java/com/example/skynet/features/CloudBackup.kt",
+    "app/src/main/java/com/example/skynet/features/WebDashboard.kt",
+    "app/src/main/java/com/example/skynet/features/WeatherHelper.kt",
+    "app/src/main/java/com/example/skynet/features/LocalLLM.kt",
+    "app/src/main/java/com/example/skynet/features/EncryptedVoiceStore.kt",
+    "app/src/main/java/com/example/skynet/features/TwoFactor.kt",
+    "app/src/main/java/com/example/skynet/features/PermissionManager.kt",
+    "app/src/main/java/com/example/skynet/features/AutoDelete.kt",
+    "app/src/main/java/com/example/skynet/features/PrivacyMode.kt",
+    "app/src/main/java/com/example/skynet/features/MultiplayerGame.kt",
+    "app/src/main/java/com/example/skynet/features/SocialPost.kt",
+    "app/src/main/java/com/example/skynet/features/LocalRadioShare.kt",
+    "app/src/main/java/com/example/skynet/features/KaraokeEngine.kt",
+    "app/src/main/java/com/example/skynet/features/SoundboardActivity.kt",
+    "app/src/main/java/com/example/skynet/features/CelebrityVoiceManager.kt",
+    "app/src/main/java/com/example/skynet/features/TriviaManager.kt",
+    "app/src/main/java/com/example/skynet/features/PluginSystem.kt",
+    "app/src/main/java/com/example/skynet/games/WordGuess.kt",
+    "app/src/main/java/com/example/skynet/games/TwentyQuestions.kt",
+    "app/src/main/java/com/example/skynet/media/LyricsParser.kt",
+    "app/src/main/java/com/example/skynet/media/MediaPlayerManager.kt",
+    "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+    "app/src/main/java/com/example/skynet/media/PodcastReceiver.kt",
+    "app/src/main/java/com/example/skynet/media/SpotifyHelper.kt",
+    "app/src/main/java/com/example/skynet/net/GeminiClient.kt",
+    "app/src/main/java/com/example/skynet/net/TelegramClient.kt",
+    "app/src/main/java/com/example/skynet/security/SpeakerAuth.kt",
+    "app/src/main/java/com/example/skynet/security/SpeakerVerification.kt",
+    "app/src/main/java/com/example/skynet/security/SpeakerVerificationTflite.kt",
+    "app/src/main/java/com/example/skynet/services/ListeningService.kt",
+    "app/src/main/java/com/example/skynet/services/MyNotificationListener.kt",
+    "app/src/main/java/com/example/skynet/settings/SettingsActivity.kt",
+    "app/src/main/java/com/example/skynet/settings/SettingsFragment.kt",
+    "app/src/main/java/com/example/skynet/ui/MainScreen.kt",
+    "app/src/main/java/com/example/skynet/ui/GamesScreen.kt",
+    "app/src/main/java/com/example/skynet/ui/SpeakerAuthScreen.kt",
+    "app/src/main/java/com/example/skynet/util/EncryptedPrefs.kt",
+    "app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt",
+    "app/src/main/java/com/example/skynet/wake/VoskWrapper.kt",
+    "app/src/main/java/com/example/skynet/wake/PorcupineListeningService.kt",
+    "app/src/main/java/com/example/skynet/wake/VoskWrapperImpl.kt",
+    "app/src/main/kotlin/com/",
+    "app/src/main/kotlin/com/example/",
+    "app/src/main/kotlin/com/example/skynet/",
+    "app/src/main/kotlin/com/example/skynet/README_PROJECT_NOTES.txt",
+    "app/src/main/res/drawable/",
+    "app/src/main/res/layout/",
+    "app/src/main/res/values/",
+    "app/src/main/res/drawable/placeholder_logo.png",
+    "app/src/main/res/drawable/background.png",
+    "app/src/main/res/drawable/skynet_background.png",
+    "app/src/main/res/layout/fragment_settings.xml",
+    "app/src/main/res/layout/activity_karaoke.xml",
+    "app/src/main/res/values/strings.xml",
+    "scripts/download_models.sh"
+  ],
+  "matches": {
+    ".lrc": [
+      "PATCH_README.txt",
+      "PATCH_README.txt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt"
+    ],
+    "Bitrise": [
+      "README.md",
+      "build.gradle.kts",
+      "PATCH_README.txt",
+      "MODEL_SETUP_README.md",
+      "app/build.gradle.kts"
+    ],
+    "EncryptedSharedPreferences": [
+      "PATCH_README.txt",
+      "app/src/main/java/com/example/skynet/util/EncryptedPrefs.kt"
+    ],
+    "Gemini": [
+      "README.md",
+      "PATCH_README.txt",
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/skynet/net/GeminiClient.kt",
+      "app/src/main/java/com/example/skynet/settings/SettingsActivity.kt",
+      "app/src/main/res/layout/fragment_settings.xml"
+    ],
+    "LRC": [
+      "README.md"
+    ],
+    "alarm": [
+      "app/src/main/java/com/example/skynet/features/IntentParser.kt"
+    ],
+    "apiKey": [
+      "app/src/main/java/com/example/skynet/features/WeatherHelper.kt"
+    ],
+    "battery": [
+      "app/src/main/java/com/example/skynet/features/OnboardingActivity.kt"
+    ],
+    "bitrise": [
+      "README.md",
+      "bitrise.yml"
+    ],
+    "build.gradle": [
+      "README.md",
+      "bitrise.yml",
+      "app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt"
+    ],
+    "call": [
+      "README.md",
+      "PATCH_README.txt",
+      "MODEL_SETUP_README.md",
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt",
+      "app/src/main/java/com/example/skynet/features/IntentParser.kt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/security/SpeakerVerification.kt",
+      "app/src/main/java/com/example/skynet/ui/SpeakerAuthScreen.kt",
+      "app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt",
+      "app/src/main/java/com/example/skynet/wake/VoskWrapper.kt"
+    ],
+    "face": [
+      "app/src/main/java/com/example/skynet/data/JokeDao.kt",
+      "app/src/main/java/com/example/skynet/net/GeminiClient.kt",
+      "app/src/main/java/com/example/skynet/net/TelegramClient.kt"
+    ],
+    "gemini": [
+      "PATCH_README.txt",
+      "app/src/main/java/com/example/skynet/settings/SettingsActivity.kt",
+      "app/src/main/java/com/example/skynet/settings/SettingsFragment.kt",
+      "app/src/main/res/layout/fragment_settings.xml"
+    ],
+    "gradle": [
+      "README.md",
+      ".gitignore",
+      "bitrise.yml",
+      "build.gradle.kts",
+      "PATCH_README.txt",
+      "app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt"
+    ],
+    "lrc": [
+      "PATCH_README.txt",
+      "app/src/main/java/com/example/skynet/media/LyricsParser.kt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt"
+    ],
+    "manifest": [
+      "app/src/main/AndroidManifest.xml"
+    ],
+    "notification": [
+      "app/src/main/AndroidManifest.xml",
+      "app/src/main/java/com/example/skynet/features/OnboardingActivity.kt",
+      "app/src/main/java/com/example/skynet/services/ListeningService.kt",
+      "app/src/main/java/com/example/skynet/services/MyNotificationListener.kt"
+    ],
+    "playback": [
+      "app/build.gradle.kts"
+    ],
+    "player": [
+      "FEATURES_ADDED_50.txt",
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/skynet/features/MultiplayerGame.kt",
+      "app/src/main/java/com/example/skynet/media/MediaPlayerManager.kt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt"
+    ],
+    "podcast": [
+      "README.md",
+      "PLACEHOLDER_NOTE.txt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/media/PodcastReceiver.kt",
+      "app/src/main/java/com/example/skynet/media/SpotifyHelper.kt"
+    ],
+    "radio": [
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt"
+    ],
+    "recognize": [
+      "app/src/main/java/com/example/skynet/wake/VoskWrapperImpl.kt"
+    ],
+    "silent": [
+      "app/src/main/java/com/example/skynet/features/SilentHours.kt"
+    ],
+    "sms": [
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt"
+    ],
+    "spotify": [
+      "PATCH_README.txt",
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/media/SpotifyHelper.kt",
+      "app/src/main/java/com/example/skynet/settings/SettingsActivity.kt",
+      "app/src/main/java/com/example/skynet/settings/SettingsFragment.kt",
+      "app/src/main/res/layout/fragment_settings.xml"
+    ],
+    "telegram": [
+      "app/src/main/java/com/example/skynet/net/TelegramClient.kt"
+    ],
+    "timer": [
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt"
+    ],
+    "voice": [
+      "README.md",
+      "PATCH_README.txt",
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/skynet/audio/TTSManager.kt",
+      "app/src/main/java/com/example/skynet/features/VoiceLogs.kt",
+      "app/src/main/java/com/example/skynet/features/EncryptedVoiceStore.kt",
+      "app/src/main/java/com/example/skynet/features/AutoDelete.kt",
+      "app/src/main/java/com/example/skynet/features/CelebrityVoiceManager.kt",
+      "app/src/main/java/com/example/skynet/security/SpeakerAuth.kt",
+      "app/src/main/java/com/example/skynet/settings/SettingsActivity.kt",
+      "app/src/main/java/com/example/skynet/wake/PorcupineWrapper.kt",
+      "app/src/main/java/com/example/skynet/wake/PorcupineListeningService.kt",
+      "app/src/main/kotlin/com/example/skynet/README_PROJECT_NOTES.txt"
+    ],
+    "آلارم": [
+      "README.md",
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt",
+      "app/src/main/java/com/example/skynet/features/IntentParser.kt"
+    ],
+    "باتری": [
+      "README.md"
+    ],
+    "تلگرام": [
+      "README.md",
+      "app/src/main/kotlin/com/example/skynet/README_PROJECT_NOTES.txt"
+    ],
+    "تماس": [
+      "README.md",
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt",
+      "app/src/main/java/com/example/skynet/features/IntentParser.kt"
+    ],
+    "رادیو": [
+      "app/src/main/java/com/example/skynet/games/TwentyQuestions.kt",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/ui/MainScreen.kt"
+    ],
+    "سایلنت": [
+      "README.md",
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt"
+    ],
+    "مخاطب": [
+      "README.md",
+      "app/src/main/java/com/example/skynet/commands/CommandProcessor.kt"
+    ],
+    "نوتیفیکیشن": [
+      "app/src/main/java/com/example/skynet/services/MyNotificationListener.kt"
+    ],
+    "هی اسکای نت": [
+      "app/src/main/java/com/example/skynet/services/ListeningService.kt",
+      "app/src/main/java/com/example/skynet/services/ListeningService.kt"
+    ],
+    "پادکست": [
+      "README.md",
+      "app/src/main/java/com/example/skynet/media/RadioScheduler.kt",
+      "app/src/main/java/com/example/skynet/media/PodcastReceiver.kt"
+    ],
+    "پیامک": [
+      "README.md"
+    ]
+  },
+  "top_level": [
+    ".gitignore",
+    "FEATURES_ADDED_50.txt",
+    "MODEL_SETUP_README.md",
+    "PATCH_README.txt",
+    "PLACEHOLDER_NOTE.txt",
+    "README.md",
+    "app",
+    "bitrise.yml",
+    "build.gradle.kts",
+    "scripts",
+    "settings.gradle.kts"
+  ]
+}

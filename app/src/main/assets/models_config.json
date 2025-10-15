@@ -1,0 +1,5 @@
+{
+  "asr_model_path": "models/vosk-fa",
+  "wake_word": "openwakeword",
+  "speaker_verification_model": "models/speaker_verification"
+}
